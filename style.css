@@ -1,0 +1,73 @@
+@import url('https://fonts.googleapis.com/css2?family=Almarai:wght@300;400;700;800&family=Archivo+Black&family=Boldonse&family=Cairo:wght@200..1000&family=Caprasimo&family=Cascadia+Mono:ital,wght@0,200..700;1,200..700&family=DM+Serif+Text:ital@0;1&family=Dancing+Script:wght@400..700&family=Delius&family=Exo+2:ital,wght@0,100..900;1,100..900&family=Google+Sans+Code:ital,wght@0,300..800;1,300..800&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Lalezar&family=Libertinus+Sans:ital,wght@0,400;0,700;1,400&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Odibee+Sans&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&family=Playwrite+AU+NSW:wght@100..400&family=Reem+Kufi+Fun:wght@400..700&family=Sevillana&family=Teko:wght@300..700&family=Tektur:wght@400..900&family=WDXL+Lubrifont+JP+N&family=WDXL+Lubrifont+SC&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Almarai:wght@300;400;700;800&family=Archivo+Black&family=Boldonse&family=Cairo:wght@200..1000&family=Caprasimo&family=Cascadia+Mono:ital,wght@0,200..700;1,200..700&family=DM+Serif+Text:ital@0;1&family=Dancing+Script:wght@400..700&family=Delius&family=Exo+2:ital,wght@0,100..900;1,100..900&family=Google+Sans+Code:ital,wght@0,300..800;1,300..800&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Lalezar&family=Libertinus+Sans:ital,wght@0,400;0,700;1,400&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Odibee+Sans&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&family=Playwrite+AU+NSW:wght@100..400&family=Reem+Kufi+Fun:wght@400..700&family=Saira:ital,wght@0,100..900;1,100..900&family=Sevillana&family=Teko:wght@300..700&family=Tektur:wght@400..900&family=WDXL+Lubrifont+JP+N&family=WDXL+Lubrifont+SC&display=swap');
+
+
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: rgb(14, 0, 85);
+}
+
+#title::after{
+    font-family: "Font Awesome 6 Free";
+    content: "\f00b";
+    font-weight: 900; 
+    margin-left: 10px;
+    color: white;
+}
+
+#contInfo{
+    display: none;
+}
+
+.rotated {
+    transform: rotate(90deg);
+    transition: all 0.25s ease;
+}
+
+#liste2{
+    border-bottom: 10px solid black;
+}
+
+/* 
+    font-family: "Font Awesome 6 Free";
+    content: "\f249";
+    font-weight: 900; 
+    margin-right: 10px;
+    color: #9abc20;
+*/
+
+@media (max-width : 767px) {
+    #bgIcon{
+        width: 50px;
+        height: 50px;
+    }
+    #contInfo{
+    display: block;
+    }
+    #Info{
+        margin-top: 0;
+    }
+    #info1{
+        font-size: medium;
+    }
+    #info2{
+        font-size: medium;
+    }
+    #Info{
+        display: none;
+    }
+    #icon-social{
+        display: grid;
+    }
+    #liste{
+        font-size: medium;
+    }
+    #headList{
+        display: block;
+    }
+}
